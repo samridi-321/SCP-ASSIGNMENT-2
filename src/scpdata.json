@@ -1,0 +1,37 @@
+{
+  "SCP-002": {
+    "Item": "SCP-002",
+    "ObjectClass": "Euclid",
+    "SpecialContainmentProcedures": "SCP-002 is to remain connected to a suitable power supply at all times. Access is restricted to Level 3 personnel and above.",
+    "Description": "SCP-002 resembles a tumorous, fleshy growth with an interior similar to a standard low-rent apartment. Any unauthorized entry triggers immediate security response.",
+    "Image": "800px-SCP002.jpg"
+  },
+  "SCP-003": {
+    "Item": "SCP-003",
+    "ObjectClass": "Safe",
+    "SpecialContainmentProcedures": "SCP-003 is to be kept in a secure locker at Site-19. Testing requires Level 2 approval.",
+    "Description": "SCP-003 is a series of magnetic disks capable of storing large amounts of data beyond conventional capacity. Handling requires anti-static equipment.",
+    "Image": "scp003.jpg"
+  },
+  "SCP-004": {
+    "Item": "SCP-004",
+    "ObjectClass": "Euclid",
+    "SpecialContainmentProcedures": "SCP-004 is stored in a locked chamber. Only one key may be used at a time, and all testing must be logged.",
+    "Description": "SCP-004 appears as a standard door with six keyholes. Any key inserted can activate anomalous effects on the connected doorway.",
+    "Image": "SCP004_door.jpg"
+  },
+  "SCP-005": {
+    "Item": "SCP-005",
+    "ObjectClass": "Safe",
+    "SpecialContainmentProcedures": "SCP-005 is kept in a secure safe. Access requires approval from two Level 2 personnel.",
+    "Description": "SCP-005 is a universal key capable of opening any lock, mechanical or electronic, without prior knowledge of the lock type.",
+    "Image": "SCP-005.jpg"
+  },
+  "SCP-006": {
+    "Item": "SCP-006",
+    "ObjectClass": "Safe",
+    "SpecialContainmentProcedures": "SCP-006 is contained in a standard containment locker. Testing requires Level 2 approval and a medical team present.",
+    "Description": "SCP-006 appears as a small bottle containing an unknown red liquid. Ingestion heals injuries at an accelerated rate.",
+    "Image": "scp006.jpg"
+  }
+}
